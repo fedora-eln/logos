@@ -1,10 +1,10 @@
-/* Fedora brand colors used in Anaconda WebUI
+/* ELN brand colors used in Anaconda WebUI
  * https://docs.fedoraproject.org/en-US/project/brand/#_colors */
 
 .anaconda {
-    --brand-default-light: #51a2da; /* New Fedora Blue */
-    --brand-default: #3c6eb4; /* Fedora Blue */
-    --brand-default-dark: #294172; /* Fedora Dark Blue */
+    --brand-default-light: #79db32; /* First Green, ELN pickle relish */
+    --brand-default: #db3279; /* Friends Magenta, ELN ketchup */
+    --brand-default-dark: #e59728; /* Features Orange, ELN mustard */
 }
 
 /* Installer header logo — served by cockpit-ws via a symlink to
@@ -17,12 +17,12 @@
     mix-blend-mode: screen;
 }
 
-/* Header bar background — Fedora blue gradient */
+/* Header bar background — ELN brand gradient */
 #anaconda-header-bar {
     background: radial-gradient(circle at 2.5rem, var(--brand-default-light) 32px, var(--brand-default) 100%);
 }
 
-/* Header title text — white on blue background */
+/* Header title text — white on coloured background */
 #anaconda-header-title {
     --pf-v6-c-content--Color: white;
 }
